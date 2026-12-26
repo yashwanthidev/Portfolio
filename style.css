@@ -12,7 +12,6 @@ body {
     line-height: 1.6;
 }
 
-/* HEADER */
 header {
     background-color: #111111;
     padding: 30px;
@@ -54,7 +53,6 @@ nav a:hover {
     color: #a3e635;
 }
 
-/* MAIN SECTIONS - Green border */
 section {
     background-color: #111111;
     color: #e5e5e5;
@@ -86,7 +84,6 @@ strong {
     color: #ffffff;
 }
 
-/* LINKS - Green for Connect / Social */
 a {
     color: #a3e635;
     margin: 5px;
@@ -98,7 +95,6 @@ a:hover {
     color: #d9f99d;
 }
 
-/* CARDS - Green border */
 figure, article, ul, address {
     background-color: #171717;
     padding: 20px;
@@ -143,7 +139,6 @@ figcaption {
     color: #a3a3a3;
 }
 
-/* RESUME - Light background */
 #resume {
     background-color: #171717;
     border: 1px solid #a3e635;
@@ -182,7 +177,6 @@ hr {
     margin: 25px 0;
 }
 
-/* FOOTER - Light background */
 footer {
     background-color: #1a2e05;
     color: #d9f99d;
